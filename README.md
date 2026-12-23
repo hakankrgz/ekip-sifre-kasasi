@@ -72,4 +72,4 @@ Doldurduğunuz tabloyu herkese açık bir yerde tutmayın. Saldırgana yol göst
 
 ## Yazının tamamı
 
-Yaptığım kurulumu [Medium'da](https://medium.com/@hakan.krgz) anlattım.
+Yaptığım kurulumu [Medium'da](https://medium.com/p/723d14a84111) anlattım.
